@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .bg {
+            height: 650Px;
+            width: 100%;
+            background-color: mediumpurple;
+        }
+
+        .row1 {
+            height: 325px;
+            width: 100%;
+            display: flex;
+            ;
+        }
+
+        .box1 {
+            height: 250px;
+            width: 15%;
+            background-color: aliceblue;
+            margin-top: 50px;
+            margin-left: 90px;
+        }
+
+        .box2 {
+            height: 250px;
+            width: 15%;
+            margin-top: 50px;
+            margin-left: 90px;
+            background-color: aliceblue;
+        }
+
+        .box3 {
+            height: 250px;
+            width: 15%;
+            margin-top: 50px;
+            margin-left: 90px;
+            background-color: aliceblue;
+        }
+
+        .box4 {
+            height: 250px;
+            width: 15%;
+            margin-left: 90px;
+            margin-top: 50px;
+            background-color: aliceblue;
+        }
+
+        .row2 {
+            height: 325px;
+            width: 100%;
+            display: flex;
+        }
+
+        .box5 {
+            height: 250px;
+            width: 15%;
+            margin-left: 90px;
+            margin-top: 50px;
+            background-color: aliceblue;
+        }
+
+        .box6 {
+            height: 250px;
+            width: 15%;
+            margin-left: 90px;
+            margin-top: 50px;
+            background-color: aliceblue;
+        }
+
+        .box7 {
+            height: 250px;
+            width: 15%;
+            margin-left: 90px;
+            margin-top: 50px;
+            background-color: aliceblue;
+        }
+
+        .box8 {
+            height: 250px;
+            width: 15%;
+            margin-left: 90px;
+            margin-top: 50px;
+            background-color: aliceblue;
+        }
+
+        .box11 {
+            height: 75px;
+            width: 100%;
+            background-color: aquamarine;
+        }
+
+        .pic {
+            height: 60px;
+            width: 33%;
+            border: white;
+            border-radius: 50%;
+            border-color: aliceblue;
+            margin-top: -28px;
+            margin-left: 35%;
+            border: 20px;
+        }
+
+        h1 {
+            font-size: 10px;
+            font-style: italic;
+            font-weight: 70;
+            font-size: medium;
+            margin-top: 3%;
+            text-align: center;
+
+        }
+
+        .para {
+            height: 40px;
+            width: 70%;
+            margin-left: 18%;
+            font-size: x-small;
+
+        }
+
+        p {
+            margin-top: 10px;
+            font-size: 10px;
+            text-align: center;
+
+        }
+
+        button {
+            border-radius: 50%;
+            height: 25px;
+            width: 25px;
+            position: absolute;
+            color: white;
+            background-color: aquamarine;
+            border: none;
+            margin-top: -10px;
+            margin-left: 14%;
+        }
+
+        .m {
+            font-size: large;
+            font-style: normal;
+            color: white;
+            margin-top: 20px;
+            margin-left: 20px;
+            font-weight: bolder;
+        }
+
+        .logo {
+            height: 20px;
+            width: 250px;
+
+            display: flex;
+            flex:
+        }
+
+        img {
+            height: 20px;
+            width: 20px;
+            margin-top: 10px;
+            margin-left: 15px;
+        }
+
+        .box12 {
+            height: 75px;
+            width: 100%;
+            background-color: rgb(127, 182, 255);
+        }
+
+        .b2 {
+            border-radius: 50%;
+            height: 25px;
+            width: 25px;
+            position: absolute;
+            color: white;
+            background-color: rgb(127, 182, 255);
+            border: none;
+            margin-top: -10px;
+            margin-left: 14%;
+        }
+
+        .box13 {
+            height: 75px;
+            width: 100%;
+            background-color: rgb(53, 94, 148);
+        }
+
+        .b3 {
+            border-radius: 50%;
+            height: 25px;
+            width: 25px;
+            position: absolute;
+            color: white;
+            background-color: rgb(53, 94, 148);
+            border: none;
+            margin-top: -10px;
+            margin-left: 14%;
+        }
+
+        .box14 {
+            height: 75px;
+            width: 100%;
+            background-color: rgb(127, 246, 255);
+        }
+
+        .b4 {
+            border-radius: 50%;
+            height: 25px;
+            width: 25px;
+            position: absolute;
+            color: white;
+            background-color: rgb(127, 246, 255);
+            border: none;
+            margin-top: -10px;
+            margin-left: 14%;
+        }
+
+        .box14 {
+            height: 75px;
+            width: 100%;
+            background-color: rgb(127, 246, 255);
+        }
+
+        .b4 {
+            border-radius: 50%;
+            height: 25px;
+            width: 25px;
+            position: absolute;
+            color: white;
+            background-color: rgb(127, 246, 255);
+            border: none;
+            margin-top: -10px;
+            margin-left: 14%;
+        }
+
+        .box15 {
+            height: 75px;
+            width: 100%;
+            background-color: rgb(218, 139, 238);
+        }
+
+        .b5 {
+            border-radius: 50%;
+            height: 25px;
+            width: 25px;
+            position: absolute;
+            color: white;
+            background-color: rgb(218, 139, 238);
+            border: none;
+            margin-top: -10px;
+            margin-left: 14%;
+        }
+
+        .box16 {
+            height: 75px;
+            width: 100%;
+            background-color: rgb(127, 246, 255);
+        }
+
+        .b6 {
+            border-radius: 50%;
+            height: 25px;
+            width: 25px;
+            position: absolute;
+            color: white;
+            background-color: rgb(127, 246, 255);
+            border: none;
+            margin-top: -10px;
+            margin-left: 14%;
+        }
+
+        .box17 {
+            height: 75px;
+            width: 100%;
+            background-color: rgb(230, 216, 221);
+        }
+
+        .b7 {
+            border-radius: 50%;
+            height: 25px;
+            width: 25px;
+            position: absolute;
+            color: white;
+            background-color: rgb(230, 216, 221);
+            border: none;
+            margin-top: -10px;
+            margin-left: 14%;
+        }
+
+        .box18 {
+            height: 75px;
+            width: 100%;
+            background-color: rgb(255, 127, 148);
+        }
+
+        .b8 {
+            border-radius: 50%;
+            height: 25px;
+            width: 25px;
+            position: absolute;
+            color: white;
+            background-color: rgb(255, 127, 148);
+            border: none;
+            margin-top: -10px;
+            margin-left: 14%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg">
+        <div class="row1">
+            <div class="box1">
+                <div class="box11">
+                    <button>+</button> <span class="m">M</span>
+                </div>
+                <div> <img class="pic"
+                        src="https://static.vecteezy.com/system/resources/thumbnails/065/664/627/small/a-black-man-in-a-black-t-shirt-free-photo.jpg"
+                        alt="">
+                    <h1>Lorem ipsum </h1>
+                    <div class="para">
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure quos accusamus voluptatem </p>
+                        <div class="logo">
+                            <img src="https://cdn-icons-png.flaticon.com/512/20/20673.png" alt="">
+                            <img src="data:image/png;base64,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"
+                                alt="">
+                            <img src=" https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/500px-Instagram_icon.png"
+                                alt="">
+                            <img src="https://static.vecteezy.com/system/resources/thumbnails/003/720/476/small/phone-icon-telephone-icon-symbol-for-app-and-messenger-vector.jpg"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box2">
+                <div class="box12">
+                    <button class="b2">+</button> <span class="m">B</span>
+                </div>
+                <div> <img class="pic"
+                        src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwdSn0JGJxekXb07q212HAJnx-xvuY8cH3mg&s
+                        alt="">
+                    <h1>Lorem ipsum </h1>
+                    <div class="para">
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure quos accusamus voluptatem </p>
+                        <div class="logo">
+                            <img src="https://cdn-icons-png.flaticon.com/512/20/20673.png" alt="">
+                            <img src="data:image/png;base64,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"
+                                alt="">
+                            <img src=" https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/500px-Instagram_icon.png"
+                                alt="">
+                            <img src="https://static.vecteezy.com/system/resources/thumbnails/003/720/476/small/phone-icon-telephone-icon-symbol-for-app-and-messenger-vector.jpg"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box3">
+                <div class="box13">
+                    <button class="b3">+</button> <span class="m">f</span>
+                </div>
+                <div> <img class="pic"
+                        src="https://w0.peakpx.com/wallpaper/220/35/HD-wallpaper-bnw-man-dark-man-black-people.jpg"
+                        alt="">
+                    <h1>Lorem ipsum </h1>
+                    <div class="para">
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure quos accusamus voluptatem </p>
+                        <div class="logo">
+                            <img src="https://cdn-icons-png.flaticon.com/512/20/20673.png" alt="">
+                            <img src="data:image/png;base64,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"
+                                alt="">
+                            <img src=" https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/500px-Instagram_icon.png"
+                                alt="">
+                            <img src="https://static.vecteezy.com/system/resources/thumbnails/003/720/476/small/phone-icon-telephone-icon-symbol-for-app-and-messenger-vector.jpg"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box4">
+                <div class="box14">
+                    <button class="b4">+</button> <span class="m">🌟</span>
+                </div>
+                <div> <img class="pic"
+                        src="https://i.pinimg.com/236x/b3/2f/13/b32f1365e23c207db371a8d1d901db20.jpg"
+                        alt="">
+                    <h1>Lorem ipsum </h1>
+                    <div class="para">
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure quos accusamus voluptatem </p>
+                        <div class="logo">
+                            <img src="https://cdn-icons-png.flaticon.com/512/20/20673.png" alt="">
+                            <img src="data:image/png;base64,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"
+                                alt="">
+                            <img src=" https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/500px-Instagram_icon.png"
+                                alt="">
+                            <img src="https://static.vecteezy.com/system/resources/thumbnails/003/720/476/small/phone-icon-telephone-icon-symbol-for-app-and-messenger-vector.jpg"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row2">
+            <div class="box5">
+                <div class="box15">
+                    <button class="b5">+</button> <span class="m">in</span>
+                </div>
+                <div> <img class="pic"
+                        src="https://thefoomer.in/cdn/shop/files/MiConv.com__11_11zon.webp?v=1698236484"
+                        alt="">
+                    <h1>Lorem ipsum </h1>
+                    <div class="para">
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure quos accusamus voluptatem </p>
+                        <div class="logo">
+                            <img src="https://cdn-icons-png.flaticon.com/512/20/20673.png" alt="">
+                            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAMAAABC4vDmAAAAjVBMVEX///8dmu7///7///wdme8Ak+wemuwAlez8//4AlfAAkOYAkOoAjukAjeYAkuYKlu/v9/uZye11t+fh9PlZreaTxezd7fYAjOqRye612PGgz+/z/fslmudBpOnJ5vSGwuzT6PS12+/A3PJps+pNpuZqueyl0+4wneUAheWCv+8umdt4vOfA4vTS7vfH6/brrWKDAAALLElEQVR4nO1ciXajOhIFSUjC2CAbQszuheCXiTP//3kj4SWYRRIYp9850/d0u90Jy1VVqVRVKjCMv/h/BYAQXL+JD2rw/1NgQP7vH2QFQY2fH/DvQPD6kwAGTfJzvC42NYq39T73kz9ChdbaouFhvcnc1Wpp294N9vJ95Z6O22jHrseC3xBbbS6Qnb/K1CUeMnuAPIvg7Fj5Ri3LX6DFTSiMg8XSQ72ErsDI9KxVVhwS48WUOB8IWVRiq5YQHqZ0E5llZm9hretXUQNccfmna5kyEXVUaa+OVfJCH0EPASJjGF3gkdOWzW5YoLYLGJWON6yyIdRnWOmW3S80H+C5nCCkHwhp1VY5GyNg7I5O//TXBnKyaFZObIu5B3iKFNeiZwWhWCtnIMZHl5fWU0K6g6SxcCvPkzKSwvLm4cR1SMpwDhWGpYUlfnIsSBo9QwoI/cMKk9kImcK0MPli012DiJXo9ik/0M/LCtgTogIsmMnCH0iZXppPZcTX3ldwEkDpeYrLEu7ET2ebdR1Wy2iCY+Cm6Gcv44RN5FbjOQHDX3l4diO/A+H3GI5SIE+RQPg6OV3h7scJChosnRCljMQ/53F2xYJZXWY/0DjPAAP79Zx4cuH6gGpz2r7IP3VYjfDt1S/ozqxDLOtoaDlRCPyXm/gPL0vPXcEkeLUzaACZOy1v9fY7yruxypT1EEiN/Fc5mab9BhThFY9Wyl9UXg03h4bMMUAKtg7+PTsXwKSkUDoFYTgXJXz/QKpLEr40yxYc+jGT8niSKP4ISspQA6W+lNR5MQ8nnkuZOOM4pSZRjtP6GjZy/rffysdqFKNlVhzChFLK/ENcLh6uyiO8VjaCzNAY8Ow8aj70uwM8xtC4vkiQ058IDlB/g39oYWSl2/SRFdnQgZIyT6iGAhZMRjgv57SnImm8VdiFFYeBhS4DQ7Zb+C1fiJAbDq2B8OwMGKX3sSG6SrS+Liv/vexPRXhCKxfV5cYyTiA9tsfobQb8JzCCAU4Y5UmpGYk6Bf0x0ebF99ZydSpyUZjN3faNxATsJ5UPCqPky3SmFfeJVb9XEQDsIiaybgppT/hPtgOkCjJAyon58MKT2oVhZwP7ScHatMRvoLHtSZNQ1hPuiXx40M25vjAQps5vUMmka6vYtoGVw+2hUxZ833dP5HLdOwPq46OoPW6YSecgRnilygQoAGc+2bzlxwdqnRz0HA4HHKcp5h69HJEcZbE75u5GUS/nklr/46RBzHwHPUgAoTTsOSFMh7TnFTcrSYqlpPLJo0iFoADblMU5pNwUUEsrmFRGd0DxoBTI1rgumMCo0uFF3zsq8yVG63mQ9GiFn92uxAAwHB+QtXEbBDC+T9YQKVudBIgZyEO6osc4EWad4gJzB50jeWsOgcZ82e89dpko03AgNnRB4fSeHrV9CciXQ5xM8tk4mvPbBZbXt2nk6lUy6bZ/EvOlpo0+iV6BgnbCEZVO1+D5pNbJwelmaPidvIbK8oW06RJrm2fxyWsv0eSoZgQMf7BkifCudbSfDnMyl+euXpKKx24P4rK/euZ0GztJyZJErYMPpmRr0evKgE8Ulm9S1LiFt1GaFACRRCF8Qj0cCyppvIT9nutz+NHHaWXXW7fcnx/Vdg4OkjTCCxo2KbYWJHYuDt8OLR+U5W9liolFPC9TFlCAISOF0uZE4RcLZDEc/5Vkm4crchfFxbH8j1JQckmZTjN84T52cOG7kOKSHSB1/zHPXDRKmJHsPstmkAFAIs330CUy7MsYH01TTUpaj3Oa049b7EpGKuV5mluBObbxYwkpbK8bnCiULDIccZW9W26sVwmUAhQSl4AfFxoY9S6RV5AK0O+iTLfJs6RAN7lqgi9UzXHHUlJrEXFQttOxZDloKTN0VDaMFBprWf5EPig0es18NFgn43tA1nBU0HiTJSoi/bm0TD1tU9+SCYX5jZouXU7KXH3P1eNQSSeUKMo21CcnZW3n6lHZSNtAHkipJIXSxNAIS9RITtJaIyfV8IVATko4BYM+y0oE0ooOB06qoRIFKZyy53tn+AViIi2/tQr9UpdgXqqSz0qKAspjEbmkHoJ8FSnTiqH+1twAoC9d9nHtPBuIpFPVFIHCpE6CR1TSoWPzscgBzipSmIcJzyqQZoqSuliQG7PvW0XKFEsgBfJdFAVyVduj/dY4GsBEgxSygp0xrpfgAXCjKjE/FCO4E9LqiyD4+D1dUr6rKjAvz83jAZSGFFcs3pfv/5zicIpp8Yxpa8v9ATZXD5kcAJ/K6j0qv89Rtc9DNkWDQFKUu98BP6gBithZdQ4fBxA13klmpcosL8OGj6dI87ELeFoOLj1xY0FFj9HQbsYdmHy2DCNMldsc2JzYHyb6nuhRXYUn7UpgUirPMXE5eeqBSL3jJEpBLTV8amyJOttpTh0YCbdylSbQqZMtnd91NoT2U9IHPj2UflOQOraHDJjORi0ik8wK7uVJzAVO1Qm64dC+2iNIPIGUr8EJmwu/TQoYa73NT6dIwLhmd5BI60w3Ul53GkEeP+u1BZJFxcZUFQA8Dm4HNMHDyK6klNHObUimlW2/RwhKlASUl+YS2XX9Ml9pHO0WSs9Jj9tKo0uMR2Cx0pVfLln2nA4NeQTdArJXlZYr3ZP2flU/lnGPRWg6kxsn98iATtCuKSee7w4EH3u9MWGElumedsyyZ5hGpeOgBEjRv9IDefHoDm+RidqkUnkA0s1Su/djN3QVeU1EABFO6Szfvb4j+dDyBfV1g6GYCLI+r4DvSymyHRys/bpMJW/DEmVUIz8R7d4dKx+6HABxz2YIsmzbJpblpvX2r46MxKhpjPVMVIAEg8bAM62se8LXf/PD4Zz77HI3TVeel8sRHU6ydR6AqluQJaVIfEAdn1NVhfHyABFgBRYxvw4rbGLsBdKr0p7GU7QMDnWPuo6EhObYOh3VD43cUNr2YZzdzincCZjBWa9mJrpT1qdRnaJcUIWizdPYWC2p157Gc7IqvNDuLOXguisj4hmab7CNhH8dIahUtWkAwlP/pEE8Z4+YkBe8KOneSVbTET+n3+vMHN9Pa7V3aTuSAiAa3Hj2HHyMz+x64P2c2tjoLvoqV5a+F7jj2kkjgejs+LAHpw0iBKXlV3wOmUBCxaf/HW2DE57yNKkpWYkfpeUPKPB2FeTZq4V5ysogCMrsZC5WTr3tPq2V1o10ypbAyBead0BPPh3JYRdas5qHJGOamp9rNfYyqhXvA9H58Ss96Qijk9RtPvJiIxb4yeDaWOZj6uCvf+hJQBScx1SWvjVj66kQaljG2kHHFfkLH1m7gBRjdwsAPL+/lBJ6/5xS7dq/0tIRGW6MlwrrvEJ6gdpo8HlXTKsKik5FNOqFDdqckGiInLZ3AUCYvuLxNYyWFXyiSYUdLXPu52iQdxpMqPRAv+aWFbKefuYeGId5n0ZGhJv48+8uEQ9NzEMIi5huylPRPcICcTrHY/eCkrVhYIYOB5GDgjCY5WUAXrqnqufmdFmJzyiTNTNpUiqeeCVBL9g2tZ+Rlk2Ok3YvZeA6ZEU62eI957gTe1kzsxL5HStO5FJX1SeHxPNgONjR2V9/c2NlsLhceSPSKb52eu+nYpY3lAwTA7RuY9aVFCFpIOrtT3QOqCnV1/ajzWn54yMeHzVpfPMcN4jDV78U6w7I8qJMEfG8y+0bvMRXfHl/2CZidJZeMC3UO5HUP6w/MvfdsT1SPyGK6pTes53FIg3eol1S+7hfI3V515oo0VDmn+O3TVCW4gHRrAyOb+v9jtW9jlP35p/H7ab0gj9BYQB1HQ9o7dX8KsC/kdRf/MUd/wN8VKSw6oeqpwAAAABJRU5ErkJggg=="
+                                alt="">
+                            <img src=" https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/500px-Instagram_icon.png"
+                                alt="">
+                            <img src="https://static.vecteezy.com/system/resources/thumbnails/003/720/476/small/phone-icon-telephone-icon-symbol-for-app-and-messenger-vector.jpg"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box6">
+                <div class="box16">
+                    <button class="b6">+</button> <span class="m">$</span>
+                </div>
+                <div> <img class="pic"
+                        src="https://www.shutterstock.com/image-photo/young-african-american-male-model-600nw-2150671575.jpg"
+                        alt="">
+                    <h1>Lorem ipsum </h1>
+                    <div class="para">
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure quos accusamus voluptatem </p>
+                        <div class="logo">
+                            <img src="https://cdn-icons-png.flaticon.com/512/20/20673.png" alt="">
+                            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAMAAABC4vDmAAAAjVBMVEX///8dmu7///7///wdme8Ak+wemuwAlez8//4AlfAAkOYAkOoAjukAjeYAkuYKlu/v9/uZye11t+fh9PlZreaTxezd7fYAjOqRye612PGgz+/z/fslmudBpOnJ5vSGwuzT6PS12+/A3PJps+pNpuZqueyl0+4wneUAheWCv+8umdt4vOfA4vTS7vfH6/brrWKDAAALLElEQVR4nO1ciXajOhIFSUjC2CAbQszuheCXiTP//3kj4SWYRRIYp9850/d0u90Jy1VVqVRVKjCMv/h/BYAQXL+JD2rw/1NgQP7vH2QFQY2fH/DvQPD6kwAGTfJzvC42NYq39T73kz9ChdbaouFhvcnc1Wpp294N9vJ95Z6O22jHrseC3xBbbS6Qnb/K1CUeMnuAPIvg7Fj5Ri3LX6DFTSiMg8XSQ72ErsDI9KxVVhwS48WUOB8IWVRiq5YQHqZ0E5llZm9hretXUQNccfmna5kyEXVUaa+OVfJCH0EPASJjGF3gkdOWzW5YoLYLGJWON6yyIdRnWOmW3S80H+C5nCCkHwhp1VY5GyNg7I5O//TXBnKyaFZObIu5B3iKFNeiZwWhWCtnIMZHl5fWU0K6g6SxcCvPkzKSwvLm4cR1SMpwDhWGpYUlfnIsSBo9QwoI/cMKk9kImcK0MPli012DiJXo9ik/0M/LCtgTogIsmMnCH0iZXppPZcTX3ldwEkDpeYrLEu7ET2ebdR1Wy2iCY+Cm6Gcv44RN5FbjOQHDX3l4diO/A+H3GI5SIE+RQPg6OV3h7scJChosnRCljMQ/53F2xYJZXWY/0DjPAAP79Zx4cuH6gGpz2r7IP3VYjfDt1S/ozqxDLOtoaDlRCPyXm/gPL0vPXcEkeLUzaACZOy1v9fY7yruxypT1EEiN/Fc5mab9BhThFY9Wyl9UXg03h4bMMUAKtg7+PTsXwKSkUDoFYTgXJXz/QKpLEr40yxYc+jGT8niSKP4ISspQA6W+lNR5MQ8nnkuZOOM4pSZRjtP6GjZy/rffysdqFKNlVhzChFLK/ENcLh6uyiO8VjaCzNAY8Ow8aj70uwM8xtC4vkiQ058IDlB/g39oYWSl2/SRFdnQgZIyT6iGAhZMRjgv57SnImm8VdiFFYeBhS4DQ7Zb+C1fiJAbDq2B8OwMGKX3sSG6SrS+Liv/vexPRXhCKxfV5cYyTiA9tsfobQb8JzCCAU4Y5UmpGYk6Bf0x0ebF99ZydSpyUZjN3faNxATsJ5UPCqPky3SmFfeJVb9XEQDsIiaybgppT/hPtgOkCjJAyon58MKT2oVhZwP7ScHatMRvoLHtSZNQ1hPuiXx40M25vjAQps5vUMmka6vYtoGVw+2hUxZ833dP5HLdOwPq46OoPW6YSecgRnilygQoAGc+2bzlxwdqnRz0HA4HHKcp5h69HJEcZbE75u5GUS/nklr/46RBzHwHPUgAoTTsOSFMh7TnFTcrSYqlpPLJo0iFoADblMU5pNwUUEsrmFRGd0DxoBTI1rgumMCo0uFF3zsq8yVG63mQ9GiFn92uxAAwHB+QtXEbBDC+T9YQKVudBIgZyEO6osc4EWad4gJzB50jeWsOgcZ82e89dpko03AgNnRB4fSeHrV9CciXQ5xM8tk4mvPbBZbXt2nk6lUy6bZ/EvOlpo0+iV6BgnbCEZVO1+D5pNbJwelmaPidvIbK8oW06RJrm2fxyWsv0eSoZgQMf7BkifCudbSfDnMyl+euXpKKx24P4rK/euZ0GztJyZJErYMPpmRr0evKgE8Ulm9S1LiFt1GaFACRRCF8Qj0cCyppvIT9nutz+NHHaWXXW7fcnx/Vdg4OkjTCCxo2KbYWJHYuDt8OLR+U5W9liolFPC9TFlCAISOF0uZE4RcLZDEc/5Vkm4crchfFxbH8j1JQckmZTjN84T52cOG7kOKSHSB1/zHPXDRKmJHsPstmkAFAIs330CUy7MsYH01TTUpaj3Oa049b7EpGKuV5mluBObbxYwkpbK8bnCiULDIccZW9W26sVwmUAhQSl4AfFxoY9S6RV5AK0O+iTLfJs6RAN7lqgi9UzXHHUlJrEXFQttOxZDloKTN0VDaMFBprWf5EPig0es18NFgn43tA1nBU0HiTJSoi/bm0TD1tU9+SCYX5jZouXU7KXH3P1eNQSSeUKMo21CcnZW3n6lHZSNtAHkipJIXSxNAIS9RITtJaIyfV8IVATko4BYM+y0oE0ooOB06qoRIFKZyy53tn+AViIi2/tQr9UpdgXqqSz0qKAspjEbmkHoJ8FSnTiqH+1twAoC9d9nHtPBuIpFPVFIHCpE6CR1TSoWPzscgBzipSmIcJzyqQZoqSuliQG7PvW0XKFEsgBfJdFAVyVduj/dY4GsBEgxSygp0xrpfgAXCjKjE/FCO4E9LqiyD4+D1dUr6rKjAvz83jAZSGFFcs3pfv/5zicIpp8Yxpa8v9ATZXD5kcAJ/K6j0qv89Rtc9DNkWDQFKUu98BP6gBithZdQ4fBxA13klmpcosL8OGj6dI87ELeFoOLj1xY0FFj9HQbsYdmHy2DCNMldsc2JzYHyb6nuhRXYUn7UpgUirPMXE5eeqBSL3jJEpBLTV8amyJOttpTh0YCbdylSbQqZMtnd91NoT2U9IHPj2UflOQOraHDJjORi0ik8wK7uVJzAVO1Qm64dC+2iNIPIGUr8EJmwu/TQoYa73NT6dIwLhmd5BI60w3Ul53GkEeP+u1BZJFxcZUFQA8Dm4HNMHDyK6klNHObUimlW2/RwhKlASUl+YS2XX9Ml9pHO0WSs9Jj9tKo0uMR2Cx0pVfLln2nA4NeQTdArJXlZYr3ZP2flU/lnGPRWg6kxsn98iATtCuKSee7w4EH3u9MWGElumedsyyZ5hGpeOgBEjRv9IDefHoDm+RidqkUnkA0s1Su/djN3QVeU1EABFO6Szfvb4j+dDyBfV1g6GYCLI+r4DvSymyHRys/bpMJW/DEmVUIz8R7d4dKx+6HABxz2YIsmzbJpblpvX2r46MxKhpjPVMVIAEg8bAM62se8LXf/PD4Zz77HI3TVeel8sRHU6ydR6AqluQJaVIfEAdn1NVhfHyABFgBRYxvw4rbGLsBdKr0p7GU7QMDnWPuo6EhObYOh3VD43cUNr2YZzdzincCZjBWa9mJrpT1qdRnaJcUIWizdPYWC2p157Gc7IqvNDuLOXguisj4hmab7CNhH8dIahUtWkAwlP/pEE8Z4+YkBe8KOneSVbTET+n3+vMHN9Pa7V3aTuSAiAa3Hj2HHyMz+x64P2c2tjoLvoqV5a+F7jj2kkjgejs+LAHpw0iBKXlV3wOmUBCxaf/HW2DE57yNKkpWYkfpeUPKPB2FeTZq4V5ysogCMrsZC5WTr3tPq2V1o10ypbAyBead0BPPh3JYRdas5qHJGOamp9rNfYyqhXvA9H58Ss96Qijk9RtPvJiIxb4yeDaWOZj6uCvf+hJQBScx1SWvjVj66kQaljG2kHHFfkLH1m7gBRjdwsAPL+/lBJ6/5xS7dq/0tIRGW6MlwrrvEJ6gdpo8HlXTKsKik5FNOqFDdqckGiInLZ3AUCYvuLxNYyWFXyiSYUdLXPu52iQdxpMqPRAv+aWFbKefuYeGId5n0ZGhJv48+8uEQ9NzEMIi5huylPRPcICcTrHY/eCkrVhYIYOB5GDgjCY5WUAXrqnqufmdFmJzyiTNTNpUiqeeCVBL9g2tZ+Rlk2Ok3YvZeA6ZEU62eI957gTe1kzsxL5HStO5FJX1SeHxPNgONjR2V9/c2NlsLhceSPSKb52eu+nYpY3lAwTA7RuY9aVFCFpIOrtT3QOqCnV1/ajzWn54yMeHzVpfPMcN4jDV78U6w7I8qJMEfG8y+0bvMRXfHl/2CZidJZeMC3UO5HUP6w/MvfdsT1SPyGK6pTes53FIg3eol1S+7hfI3V515oo0VDmn+O3TVCW4gHRrAyOb+v9jtW9jlP35p/H7ab0gj9BYQB1HQ9o7dX8KsC/kdRf/MUd/wN8VKSw6oeqpwAAAABJRU5ErkJggg=="
+                                alt="">
+                            <img src=" https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/500px-Instagram_icon.png"
+                                alt="">
+                            <img src="https://static.vecteezy.com/system/resources/thumbnails/003/720/476/small/phone-icon-telephone-icon-symbol-for-app-and-messenger-vector.jpg"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box7">
+                <div class="box17">
+                    <button class="b7">+</button> <span class="m">*</span>
+                </div>
+                <div> <img class="pic"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfQGIckFwJ9tseUgpTtQTt71rM0hfqPZJJeA&s"
+                        alt="">
+                    <h1>Lorem ipsum </h1>
+                    <div class="para">
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure quos accusamus voluptatem </p>
+                        <div class="logo">
+                            <img src="https://cdn-icons-png.flaticon.com/512/20/20673.png" alt="">
+                            <img src="data:image/png;base64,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"
+                                alt="">
+                            <img src=" https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/500px-Instagram_icon.png"
+                                alt="">
+                            <img src="https://static.vecteezy.com/system/resources/thumbnails/003/720/476/small/phone-icon-telephone-icon-symbol-for-app-and-messenger-vector.jpg"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box8">
+                <div class="box18">
+                    <button class="b8">+</button> <span class="m">@</span>
+                </div>
+                <div> <img class="pic"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbHktrIM_rslnS4p-EbfjWc3jeC1vWTupcCg&s       "
+                        alt="">
+                    <h1>Lorem ipsum </h1>
+                    <div class="para">
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure quos accusamus voluptatem </p>
+                        <div class="logo">
+                            <img src="https://cdn-icons-png.flaticon.com/512/20/20673.png" alt="">
+                            <img src="data:image/png;base64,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"
+                                alt="">
+                            <img src=" https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/500px-Instagram_icon.png"
+                                alt="">
+                            <img src="https://static.vecteezy.com/system/resources/thumbnails/003/720/476/small/phone-icon-telephone-icon-symbol-for-app-and-messenger-vector.jpg"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <body>
+
+    </body>
+
+</html>
